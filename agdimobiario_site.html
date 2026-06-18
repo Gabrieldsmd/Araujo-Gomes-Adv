@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Araujo Gomes — Advogados Especializados em Condomínios</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#000;color:#fff;}
+.brand{color:#e8325a;}
+.btn-primary{background:#e8325a;color:#fff;border:none;padding:13px 30px;border-radius:4px;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s;}
+.btn-primary:hover{background:#c4234a;}
+.btn-outline{background:transparent;color:#e8325a;border:2px solid #e8325a;padding:11px 26px;border-radius:4px;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;transition:all .2s;}
+.btn-outline:hover{background:#e8325a;color:#fff;}
+nav{background:#000;border-bottom:1px solid #1a1a1a;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:68px;position:sticky;top:0;z-index:100;}
+.nav-logo{display:flex;align-items:center;gap:10px;}
+.nav-ag{font-size:26px;font-weight:900;color:#e8325a;letter-spacing:-1px;}
+.nav-name{font-size:11px;color:#aaa;line-height:1.4;}
+.nav-links{display:flex;gap:26px;list-style:none;}
+.nav-links a{color:#ccc;text-decoration:none;font-size:13px;transition:color .2s;}
+.nav-links a:hover{color:#e8325a;}
+.hero{background:#000;min-height:500px;display:flex;align-items:center;padding:70px 40px;border-bottom:1px solid #111;}
+.hero-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:40px;width:100%;}
+.hero-content{max-width:560px;}
+.hero-badge{display:inline-block;background:#160005;border:1px solid #e8325a;color:#e8325a;font-size:11px;padding:4px 14px;border-radius:20px;margin-bottom:18px;letter-spacing:1px;}
+.hero h1{font-size:38px;font-weight:800;line-height:1.18;margin-bottom:16px;}
+.hero p{font-size:16px;color:#bbb;line-height:1.7;margin-bottom:28px;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;}
+.logo-box{background:#111;border:1px solid #222;border-radius:12px;padding:36px 40px;display:flex;flex-direction:column;align-items:center;gap:14px;min-width:240px;}
+.logo-svg-wrap{width:110px;height:100px;position:relative;}
+.logo-title{font-size:13px;font-weight:700;letter-spacing:2px;color:#fff;text-align:center;}
+.logo-sub{font-size:10px;color:#aaa;text-align:center;line-height:1.5;}
+section{padding:70px 40px;text-align:center;}
+.sec-label{font-size:11px;color:#e8325a;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;}
+.sec-title{font-size:30px;font-weight:800;margin-bottom:12px;}
+.divider{width:50px;height:3px;background:#e8325a;border-radius:2px;margin:0 auto 44px;}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:980px;margin:0 auto;}
+.svc-card{background:#111;border:1px solid #222;border-radius:10px;padding:30px 22px;transition:border-color .2s,transform .2s;text-align:left;}
+.svc-card:hover{border-color:#e8325a;transform:translateY(-4px);}
+.svc-icon{width:48px;height:48px;background:#160005;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:22px;}
+.svc-card h3{font-size:17px;font-weight:700;margin-bottom:8px;}
+.svc-card p{font-size:13px;color:#999;line-height:1.7;}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:840px;margin:0 auto;}
+.why-card{background:#111;border:1px solid #222;border-radius:10px;padding:22px;display:flex;gap:14px;align-items:flex-start;text-align:left;}
+.why-icon{font-size:20px;min-width:32px;}
+.why-card h4{font-size:14px;font-weight:700;margin-bottom:5px;}
+.why-card p{font-size:13px;color:#999;line-height:1.6;}
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:0 auto;}
+.depo-card{background:#111;border:1px solid #222;border-radius:10px;padding:22px;text-align:left;}
+.stars{color:#e8325a;font-size:14px;margin-bottom:10px;}
+.depo-card p{font-size:13px;color:#bbb;line-height:1.7;margin-bottom:14px;font-style:italic;}
+.depo-author{font-size:13px;font-weight:700;}
+.depo-role{font-size:11px;color:#666;margin-top:2px;}
+.cta-sec{background:#0a0003;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a;}
+.cta-sec h2{font-size:30px;font-weight:800;margin-bottom:14px;}
+.cta-sec p{font-size:15px;color:#999;margin-bottom:30px;}
+.wpp-btn{background:#25D366;color:#fff;border:none;padding:15px 36px;border-radius:4px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:10px;text-decoration:none;transition:background .2s;}
+.wpp-btn:hover{background:#1abe57;}
+footer{background:#000;border-top:1px solid #111;padding:36px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;}
+.foot-ag{font-size:22px;font-weight:900;color:#e8325a;}
+.foot-tag{font-size:11px;color:#555;margin-top:3px;}
+.foot-links{display:flex;gap:22px;}
+.foot-links a{color:#555;text-decoration:none;font-size:12px;transition:color .2s;}
+.foot-links a:hover{color:#e8325a;}
+.foot-copy{font-size:11px;color:#333;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-ag">AG</div>
+    <div class="nav-name">ARAUJO GOMES<br><span style="color:#e8325a">Advogados Especializados</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Início</a></li>
+    <li><a href="#">Serviços</a></li>
+    <li><a href="#">Sobre</a></li>
+    <li><a href="#">Depoimentos</a></li>
+    <li><a href="#">Contato</a></li>
+  </ul>
+  <a class="btn-primary" href="#">Fale Conosco</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">⚖️ Especialistas em Condomínios</div>
+      <h1>Soluções Jurídicas e <span class="brand">Imobiliárias</span><br>com Excelência</h1>
+      <p>Da assessoria jurídica condominial à compra e venda de imóveis — somos seus parceiros em todas as etapas, com segurança e profissionalismo.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#">Consultoria Gratuita</a>
+        <a class="btn-outline" href="#">Ver Serviços</a>
+      </div>
+      <p style="font-size:11px;color:#444;margin-top:18px">🌐 agdimobiario.com.br</p>
+    </div>
+    <div>
+      <div class="logo-box">
+        <svg width="110" height="96" viewBox="0 0 110 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="55,4 108,50 2,50" fill="#e8325a"/>
+          <rect x="12" y="8" width="10" height="22" fill="#e8325a"/>
+          <rect x="18" y="50" width="74" height="46" fill="#111" stroke="#333" stroke-width="1"/>
+          <text x="55" y="85" font-size="38" font-weight="900" font-family="Arial" fill="#e8325a" text-anchor="middle" font-style="italic">AG</text>
+        </svg>
+        <div class="logo-title">ARAUJO GOMES</div>
+        <div class="logo-sub">Advogados Especializados<br>em Condomínios</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIÇOS -->
+<section style="background:#050505">
+  <div class="sec-label">O QUE FAZEMOS</div>
+  <div class="sec-title">Nossos <span class="brand">Serviços</span></div>
+  <div class="divider"></div>
+  <div class="services-grid">
+    <div class="svc-card">
+      <div class="svc-icon">🏠</div>
+      <h3>Venda de Imóveis</h3>
+      <p>Comercializamos imóveis residenciais e comerciais com segurança jurídica completa, garantindo a melhor negociação para compradores e vendedores.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon">🤝</div>
+      <h3>Corretagem</h3>
+      <p>Intermediamos negociações com profissionalismo e transparência, conectando as partes e conduzindo o processo do início ao fechamento.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon">⚖️</div>
+      <h3>Advocacia Condominial</h3>
+      <p>Assessoria jurídica especializada para condomínios: assembleias, inadimplência, convenções, regulamentos internos e gestão de conflitos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUE AG -->
+<section style="background:#000">
+  <div class="sec-label">NOSSOS DIFERENCIAIS</div>
+  <div class="sec-title">Por que escolher a <span class="brand">AG?</span></div>
+  <div class="divider"></div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🏆</div>
+      <div>
+        <h4>Especialização Comprovada</h4>
+        <p>Equipe dedicada exclusivamente ao direito condominial e mercado imobiliário, com experiência prática em centenas de casos.</p>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🔒</div>
+      <div>
+        <h4>Segurança Jurídica Total</h4>
+        <p>Cada transação é analisada e documentada com rigor técnico para proteger seus direitos e preservar seu patrimônio.</p>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <div>
+        <h4>Atendimento Ágil</h4>
+        <p>Respostas rápidas e soluções práticas. Entendemos que seu tempo é valioso e agimos com urgência quando necessário.</p>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📋</div>
+      <div>
+        <h4>Transparência e Ética</h4>
+        <p>Honorários claros, prazos realistas e comunicação direta em todas as etapas. Sem surpresas, sem letras miúdas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section style="background:#050505">
+  <div class="sec-label">DEPOIMENTOS</div>
+  <div class="sec-title">O que dizem nossos <span class="brand">Clientes</span></div>
+  <div class="divider"></div>
+  <div class="depo-grid">
+    <div class="depo-card">
+      <div class="stars">★★★★★</div>
+      <p>"Excelente assessoria na compra do meu apartamento. Todo o processo foi seguro e tranquilo graças à equipe AG."</p>
+      <div class="depo-author">Carlos Mendonça</div>
+      <div class="depo-role">Síndico — Cond. Residencial Jardins</div>
+    </div>
+    <div class="depo-card">
+      <div class="stars">★★★★★</div>
+      <p>"Resolveram em semanas um problema de inadimplência que durava anos no nosso condomínio. Profissionais exemplares."</p>
+      <div class="depo-author">Ana Paula Ferreira</div>
+      <div class="depo-role">Administradora de Condomínio</div>
+    </div>
+    <div class="depo-card">
+      <div class="stars">★★★★★</div>
+      <p>"Vendi meu imóvel com toda a segurança jurídica necessária. Recomendo sem hesitar para qualquer transação imobiliária."</p>
+      <div class="depo-author">Roberto Silva</div>
+      <div class="depo-role">Proprietário — São Paulo, SP</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <h2>Pronto para resolver sua <span class="brand">situação?</span></h2>
+  <p>Fale com um de nossos especialistas agora. Primeira consulta gratuita e sem compromisso.</p>
+  <a class="wpp-btn" href="#">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.855L.057 23.428a.75.75 0 00.916.916l5.573-1.475A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75A9.75 9.75 0 112.25 12 9.761 9.761 0 0112 2.25z"/></svg>
+    Falar pelo WhatsApp
+  </a>
+  <p style="font-size:11px;color:#444;margin-top:16px">🌐 agdimobiario.com.br</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="foot-ag">AG</div>
+    <div class="foot-tag">ARAUJO GOMES — Advogados Especializados em Condomínios<br>agdimobiario.com.br</div>
+  </div>
+  <div class="foot-links">
+    <a href="#">Serviços</a>
+    <a href="#">Sobre</a>
+    <a href="#">Contato</a>
+    <a href="#">WhatsApp</a>
+  </div>
+  <div class="foot-copy">© 2026 Araujo Gomes. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
